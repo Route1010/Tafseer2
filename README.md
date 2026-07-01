@@ -1,7 +1,7 @@
 <div align="center">
   <h1>👋 Hi, I'm Tafseer Alam</h1>
   <p><strong>Turning Data Into Insights and Ideas into Intelligent Solutions.</strong></p>
-  <p>Python • SQL • Power BI • Machine Learning • Data Science • Automation • Web Development</p>
+  <p>Python • SQL • Power BI • Machine Learning • Data Science • MERN Stack • Web Development</p>
 </div>
 
 <br />
@@ -30,12 +30,12 @@
       <p style="font-size: 12px; color: #8b949e;">ML Models, Deep Learning, Computer Vision, NLP</p>
       <a href="#-computer-vision--deep-learning"><strong>Explore Projects →</strong></a>
     </td>
-    <!-- Python Development Card -->
+    <!-- Full Stack Developer Card -->
     <td width="25%" align="center" style="border: 1px solid #1f2328; border-radius: 6px; padding: 16px;">
-      <p align="center">🐍</p>
-      <h3>Python Dev</h3>
-      <p style="font-size: 12px; color: #8b949e;">Python Apps, Automation, APIs, Tools & Utilities</p>
-      <a href="#-python-development--automation"><strong>Explore Projects →</strong></a>
+      <p align="center">🥞</p>
+      <h3>Full Stack Dev</h3>
+      <p style="font-size: 12px; color: #8b949e;">MERN Stack Applications, Responsive Web Apps, REST APIs</p>
+      <a href="#-full-stack-development--mern-stack"><strong>Explore Projects →</strong></a>
     </td>
   </tr>
 </table>
@@ -73,6 +73,6 @@
 ## 📊 Data Analytics & Dashboards
 * **[Data Analysis Dashboard](https://github.com)** - Interactive dashboards created using PowerBI and Tableau for business metric tracking.
 
-## 🐍 Python Development & Automation
-* **[Domain Data Extractor](https://github.com)** - Streamlit web app built to bulk extract domain records from source data documents.
-* **[Voice Recognition App](https://github.com)** - Core backend tools handling audio streaming translation arrays.
+## 🥞 Full Stack Development & MERN Stack
+* **[Smart Study Scheduler](https://github.com)** - Full-stack web application built with React, Node.js, Express, and TailwindCSS for responsive task scheduling.
+* **[MERN Application Portfolio](https://github.com)** - Dynamic, high-performance web applications leveraging MongoDB databases and robust REST API endpoints.
