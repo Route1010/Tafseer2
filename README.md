@@ -6,31 +6,67 @@
 
 <br />
 
-<!-- 4-COLUMN JUMP LINKS VIA UI CARDS -->
+<!-- 4-COLUMN EXPLORE SECTIONS -->
 <p align="center">
+  <!-- Data Analyst Card -->
   <a href="#-data-analytics--dashboards">
-    <img src="https://vercel.app" width="23%" />
+    <img src="https://githubusercontent.com" style="display:none;"/>
+    <svg width="220" height="130" viewBox="0 0 220 130" fill="none" xmlns="http://w3.org" style="background: #0d1117; border: 1px solid #1f2328; border-radius: 6px;">
+      <rect width="220" height="130" rx="6" fill="#0d1117"/>
+      <text x="20" y="35" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="14" fill="#58a6ff">📊 Data Analyst</text>
+      <text x="20" y="65" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">Dashboards, Reports, SQL</text>
+      <text x="20" y="80" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">Insights & Analysis</text>
+      <text x="20" y="110" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11" fill="#58a6ff">Explore Projects →</text>
+    </svg>
   </a>
+  &nbsp;
+  <!-- Data Science Card -->
   <a href="#-machine-learning--data-science">
-    <img src="https://vercel.app" width="23%" />
+    <svg width="220" height="130" viewBox="0 0 220 130" fill="none" xmlns="http://w3.org" style="background: #0d1117; border: 1px solid #1f2328; border-radius: 6px;">
+      <rect width="220" height="130" rx="6" fill="#0d1117"/>
+      <text x="20" y="35" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="14" fill="#3fb950">🔬 Data Science</text>
+      <text x="20" y="65" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">EDA, Statistical Analysis,</text>
+      <text x="20" y="80" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">Predictive Analytics</text>
+      <text x="20" y="110" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11" fill="#3fb950">Explore Projects →</text>
+    </svg>
   </a>
+  &nbsp;
+  <!-- Machine Learning Card -->
   <a href="#-computer-vision--deep-learning">
-    <img src="https://vercel.app" width="23%" />
+    <svg width="220" height="130" viewBox="0 0 220 130" fill="none" xmlns="http://w3.org" style="background: #0d1117; border: 1px solid #1f2328; border-radius: 6px;">
+      <rect width="220" height="130" rx="6" fill="#0d1117"/>
+      <text x="20" y="35" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="14" fill="#bc8cff">🤖 Machine Learning</text>
+      <text x="20" y="65" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">ML Models, Deep Learning,</text>
+      <text x="20" y="80" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">Computer Vision, NLP</text>
+      <text x="20" y="110" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11" fill="#bc8cff">Explore Projects →</text>
+    </svg>
   </a>
+  &nbsp;
+  <!-- Full Stack Developer Card -->
   <a href="#-full-stack-development--mern-stack">
-    <img src="https://vercel.app" width="23%" />
+    <svg width="220" height="130" viewBox="0 0 220 130" fill="none" xmlns="http://w3.org" style="background: #0d1117; border: 1px solid #1f2328; border-radius: 6px;">
+      <rect width="220" height="130" rx="6" fill="#0d1117"/>
+      <text x="20" y="35" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="14" fill="#f2c811">🥞 Full Stack Dev</text>
+      <text x="20" y="65" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">MERN Stack Applications,</text>
+      <text x="20" y="80" font-family="Segoe UI, sans-serif" font-size="11" fill="#8b949e">Responsive Web Apps, APIs</text>
+      <text x="20" y="110" font-family="Segoe UI, sans-serif" font-weight="bold" font-size="11" fill="#f2c811">Explore Projects →</text>
+    </svg>
   </a>
 </p>
 
 <br />
 
 <!-- CONNECT QUICKBAR -->
-<p align="center">
-  🤝 Let's connect and build something amazing! &nbsp;|&nbsp; 
-  <a href="https://linkedin.com" target="_blank">🔹 LinkedIn</a> &nbsp;|&nbsp; 
-  <a href="https://tafseeralam.dev" target="_blank">🌐 Portfolio</a> &nbsp;|&nbsp; 
-  <a href="mailto:tafseer.alam@gmail.com">📩 Email</a>
-</p>
+<table width="100%">
+  <tr>
+    <td align="left">🤝 Let's connect and build something amazing!</td>
+    <td align="right">
+      <a href="https://linkedin.com" target="_blank">🔹 LinkedIn</a> &nbsp;|&nbsp; 
+      <a href="https://tafseeralam.dev" target="_blank">🌐 Portfolio</a> &nbsp;|&nbsp; 
+      <a href="mailto:tafseer.alam@gmail.com">📩 Email</a>
+    </td>
+  </tr>
+</table>
 
 <br />
 <hr style="border-top: 1px solid #30363d;" />
